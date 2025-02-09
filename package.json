@@ -4,6 +4,7 @@
   "description": "List: resources, tools, tips, helper",
   "dependencies": {
     "fs": "0.0.1-security",
+    "node-fetch": "^3.3.2",
     "rehype-stringify": "^5.0.0",
     "remark": "^10.0.1",
     "remark-breaks": "^1.0.2",
